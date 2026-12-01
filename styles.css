@@ -341,3 +341,29 @@ header.nav .logo small{color:var(--soft)}
 .logo .mark{width:66px;height:66px;background:transparent url(images/logo-gold.png) center/contain no-repeat;border-radius:0}
 footer .logo .mark{width:72px;height:72px}
 @media(max-width:860px){nav.links{border-top:1px solid var(--line)}header.nav .wrap{min-height:0}.logo .mark{width:54px;height:54px}}
+
+/* former black bands -> brand gold */
+.dark{background:#8c6b35;color:#fff}
+.dark p{color:#fdf8f0}
+.dark .kicker{color:#1b1712}
+.dark h2 em{color:#1b1712}
+.dark .btn.fill{background:#111;border-color:#111;color:#fff}
+.dark .btn.fill:hover{background:#000;border-color:#000}
+.dark .btn.ghost{color:#fff;border-color:#fff}
+.dark .btn.ghost:hover{background:#fff;color:#8c6b35}
+.dark .why-grid{border-top-color:rgba(255,255,255,.35)}
+.dark .why-grid div{border-color:rgba(255,255,255,.35)}
+.dark .vids video{border-color:rgba(255,255,255,.3)}
+.dark .vids figcaption{color:#fff}
+.dark .pull cite,.pull cite{color:#fdf8f0}
+.dark .info{border-top-color:rgba(255,255,255,.35)}
+.dark .info div{border-bottom-color:rgba(255,255,255,.35)}
+.dark .info span{color:rgba(255,255,255,.78)}
+.dark .info a{color:#fff !important;text-decoration:underline;text-underline-offset:3px}
+.dark p a{color:#fff !important}
+.dark .note{color:rgba(255,255,255,.8) !important}
+.dark label{color:#fff}
+.dark input,.dark select,.dark textarea{background:#fff;color:var(--ink);border-color:transparent}
+.dark .sent{border-color:#fff;color:#fff}
+.dark .badge-row span{border-color:rgba(255,255,255,.55);color:#fff}
+.ph.brand{background-color:#8c6b35}
