@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="images/favicon.png">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body data-page="services">
 
@@ -64,6 +64,12 @@
       <button class="tab" role="tab" id="tab-facial" aria-controls="p-facial" aria-selected="true">Facial cleanse</button>
       <button class="tab" role="tab" id="tab-massage" aria-controls="p-massage" aria-selected="false" tabindex="-1">Massage therapies</button>
       <button class="tab" role="tab" id="tab-postop" aria-controls="p-postop" aria-selected="false" tabindex="-1">Post-surgical care</button>
+      <button class="tab" role="tab" id="tab-fillers" aria-controls="p-fillers" aria-selected="false" tabindex="-1">Fillers</button>
+      <button class="tab" role="tab" id="tab-botox" aria-controls="p-botox" aria-selected="false" tabindex="-1">Neuromodulators</button>
+      <button class="tab" role="tab" id="tab-bio" aria-controls="p-bio" aria-selected="false" tabindex="-1">Collagen biostimulators</button>
+      <button class="tab" role="tab" id="tab-threads" aria-controls="p-threads" aria-selected="false" tabindex="-1">Thread lift</button>
+      <button class="tab" role="tab" id="tab-regen" aria-controls="p-regen" aria-selected="false" tabindex="-1">Regenerative medicine &amp; vitamins</button>
+      <button class="tab" role="tab" id="tab-tech" aria-controls="p-tech" aria-selected="false" tabindex="-1">Technology &amp; devices</button>
     </div>
 
     <div class="panel" role="tabpanel" id="p-facial" aria-labelledby="tab-facial">
@@ -91,6 +97,60 @@
         <p style="margin-top:14px;color:var(--soft)">Specialized care to support recovery and healing after surgery, with gentle techniques and close attention at every stage.</p>
         <ul><li>Post-surgical massage</li><li>Support for a smoother recovery</li><li>Personalized follow-up plan</li></ul>
         <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book post-op care</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-fillers" aria-labelledby="tab-fillers" hidden>
+      <div class="ph" style="background-image:url(images/hero/aa-hero-injectables.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center"></div>
+      <div>
+        <h3>Fillers</h3>
+        <p style="margin-top:14px;color:var(--soft)">Hyaluronic acid fillers restore volume, define contours and soften lines for a refreshed, natural look. Your plan is designed after an evaluation of your features.</p>
+        <ul><li>Lips, cheeks, chin and jawline</li><li>Under-eye and smile lines</li><li>Natural, balanced facial harmony</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-botox" aria-labelledby="tab-botox" hidden>
+      <div class="ph" style="background-image:url(images/gallery/t1.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center 30%"></div>
+      <div>
+        <h3>Neuromodulators</h3>
+        <p style="margin-top:14px;color:var(--soft)">Botox relaxes the muscles that cause expression lines, smoothing the forehead, frown lines and crow's feet while keeping your expressions natural.</p>
+        <ul><li>Forehead, frown lines and crow's feet</li><li>Quick treatment, no downtime</li><li>Prevention of new wrinkles</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-bio" aria-labelledby="tab-bio" hidden>
+      <div class="ph" style="background-image:url(images/hero/aa-hero-rejuvenation.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center"></div>
+      <div>
+        <h3>Collagen biostimulators</h3>
+        <p style="margin-top:14px;color:var(--soft)">Radiesse and Sculptra stimulate your own collagen production to improve firmness, skin quality and volume gradually over time.</p>
+        <ul><li>Radiesse</li><li>Sculptra</li><li>Gradual, long-lasting results</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-threads" aria-labelledby="tab-threads" hidden>
+      <div class="ph" style="background-image:url(images/photos/p3.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center 30%"></div>
+      <div>
+        <h3>Thread lift</h3>
+        <p style="margin-top:14px;color:var(--soft)">Absorbable tensor threads lift and reposition sagging tissue, defining the jawline and contours without surgery while stimulating collagen.</p>
+        <ul><li>Non-surgical lift</li><li>Jawline and facial contour definition</li><li>Collagen stimulation</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-regen" aria-labelledby="tab-regen" hidden>
+      <div class="ph" style="background-image:url(images/photos/p5.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center 30%"></div>
+      <div>
+        <h3>Regenerative medicine &amp; vitamins</h3>
+        <p style="margin-top:14px;color:var(--soft)">Advanced regenerative treatments that support skin repair and renewal, improving texture, tone and radiance from within.</p>
+        <ul><li>Exosomes</li><li>Salmon PDRN</li><li>Snow White cocktail</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-tech" aria-labelledby="tab-tech" hidden>
+      <div class="ph" style="background-image:url(images/hero/aa-hero-technology.jpg),linear-gradient(135deg,#ecdcd2,#a8834a);background-position:center"></div>
+      <div>
+        <h3>Technology &amp; devices</h3>
+        <p style="margin-top:14px;color:var(--soft)">Advanced technology for skin tightening, texture refinement and long-lasting hair reduction.</p>
+        <ul><li>Morpheus8 radiofrequency microneedling</li><li>Diode laser hair removal</li><li>Treatments for face and body</li></ul>
+        <a href="contact.html" class="btn fill"><svg class="lotus"><use href="#lotus"/></svg>Book a consultation</a>
       </div>
     </div>
   </div>
@@ -143,6 +203,6 @@
   </div>
 </footer>
 
-<script src="main.js?v=5"></script>
+<script src="main.js?v=6"></script>
 </body>
 </html>
